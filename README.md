@@ -2,10 +2,18 @@
 
 A production-ready **Customer Churn Prediction** system with a strong focus on **business value**, not just model performance. This project simulates a real-world use case where data science directly supports revenue-impacting decisions.
 
+> **At scale, this system enables proactive retention with positive ROI even under conservative assumptions.**
+
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)
 ![XGBoost](https://img.shields.io/badge/XGBoost-2.0+-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+---
+
+## 📖 Full Documentation
+
+For a detailed deep-dive into the methodology, model interpretation, and comprehensive business impact analysis, please refer to the **[Project Report](PROJECT_REPORT.md)**.
 
 ---
 
@@ -16,7 +24,7 @@ A production-ready **Customer Churn Prediction** system with a strong focus on *
 - [Project Structure](#-project-structure)
 - [Installation](#-installation)
 - [Quick Start](#-quick-start)
-- [Business Assumptions](#-business-assumptions)
+- [Business Assumptions & ROI](#-business-assumptions--roi)
 - [Model Performance](#-model-performance)
 - [Dashboard Features](#-dashboard-features)
 - [Key Findings](#-key-findings)
@@ -70,6 +78,7 @@ customer-churn-prediction/
 ├── feature_names.pkl                            # Feature column names
 ├── business_params.pkl                          # Business assumptions
 ├── requirements.txt                             # Python dependencies
+├── PROJECT_REPORT.md                            # Detailed Project Report
 └── README.md                                    # This file
 ```
 
@@ -132,7 +141,7 @@ The dashboard will open at `http://localhost:8501`
 
 ---
 
-## 📊 Business Assumptions
+## 📊 Business Assumptions & ROI
 
 These assumptions are clearly documented and used consistently:
 
@@ -153,6 +162,13 @@ These assumptions are clearly documented and used consistently:
 | No Churn   | Churn (FN)    | ❌ Lost customer        | -$777.12         |
 
 > **Key Insight:** Missing a churner costs **20x more** than an unnecessary discount!
+
+### Sensitivity Analysis
+
+Our analysis shows the strategy offers **robust profitability**:
+
+- Even with a conservative **30% save rate**, the system yields a positive net profit.
+- It remains profitable as long as the intervention saves at least ~5% of targeted churners.
 
 ---
 
@@ -192,15 +208,15 @@ _Figure 4: Confusion Matrices for evaluated models_
 ### 2. Model Performance View
 
 - Confusion matrix analysis
-- ROC curve visualization
+- ROC curve visualization (Decision Threshold Optimization)
 - Metric explanations
 
 ### 3. Customer Prediction
 
-- Input customer attributes
 - Real-time churn probability
 - Clear recommendation: **"Offer Discount"** or **"No Action Required"**
 - Risk factor analysis
+- Support for rapid decision-making
 
 ---
 
